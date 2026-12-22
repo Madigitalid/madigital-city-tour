@@ -1,0 +1,79 @@
+{
+  "city": "Madiun",
+  "vehicle": "MABOUR",
+  "duration_seconds": 48,
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "watermark": "Madigital.id",
+  "end_credit": "madigital.id",
+  "route": [
+    "Jawa Parking Area",
+    "Kartini",
+    "Pahlawan",
+    "Semeru",
+    "Alun-Alun Utara",
+    "Alun-Alun Barat",
+    "Kolonel Mahardi",
+    "Panglima Sudirman",
+    "Dr Sutomo",
+    "Jawa Parking Area"
+  ],
+  "shots": [
+    {
+      "seconds": 4.5,
+      "subject": "Peta Jalan Pahlawan",
+      "camera": "Turun perlahan dari tampilan udara"
+    },
+    {
+      "seconds": 5.5,
+      "subject": "Jalan Pahlawan",
+      "camera": "Ikuti bus dari sudut tiga perempat ke samping"
+    },
+    {
+      "seconds": 4,
+      "subject": "Bus MABOUR",
+      "camera": "Mundur di depan bus dengan kecepatan seimbang"
+    },
+    {
+      "seconds": 4,
+      "subject": "Replika Liberty",
+      "camera": "Naik saat bus melintas di depan plaza"
+    },
+    {
+      "seconds": 4,
+      "subject": "Patung Merlion",
+      "camera": "Geser melintasi kolam"
+    },
+    {
+      "seconds": 3.5,
+      "subject": "Balai Kota Madiun",
+      "camera": "Naik menghadap fasad dan menara jam"
+    },
+    {
+      "seconds": 3,
+      "subject": "Replika Ka'bah",
+      "camera": "Buat lintasan pendek mengitari sudut bangunan"
+    },
+    {
+      "seconds": 4,
+      "subject": "Replika Eiffel",
+      "camera": "Naik di atas kanal"
+    },
+    {
+      "seconds": 3.5,
+      "subject": "Pahlawan Street Center",
+      "camera": "Tarik kamera menjauh dari bus"
+    },
+    {
+      "seconds": 8.5,
+      "subject": "Rute wisata malam",
+      "camera": "Telusuri rute pada peta"
+    },
+    {
+      "seconds": 3.5,
+      "subject": "Madiun Bus on Tour",
+      "camera": "Putar diorama perlahan dan tampilkan end_credit"
+    }
+  ]
+}
